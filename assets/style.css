@@ -1,0 +1,24 @@
+
+body {
+    background: linear-gradient(-45deg, #4338ca, #3b82f6, #06b6d4, #8b5cf6,#ec4899);
+    background-size: 400% 400%;
+    animation: vibrantGradientBG 12s ease infinite;
+    color: #f8fafc;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    margin: 0;
+}
+
+@keyframes vibrantGradientBG {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+
